@@ -1,43 +1,14 @@
-# VoidX
+# VoidX Documentation
 
-**Think Outside the Box.**
+Official public documentation for the VoidX operating system.
 
-VoidX — самостоятельный проект операционной системы с собственной архитектурой, ядром и моделью взаимодействия компонентов.
+This repository contains public-facing architecture specifications and stable design documentation. Internal development logs, prototype implementation notes, experimental details, and chat handoff material are maintained separately and are not published here.
 
-**Состояние на 31 декабря 2026:** VNU уже загружается в QEMU; работает framebuffer-терминал, новый шрифтовой renderer и базовый ввод с клавиатуры. Это ранний прототип, а не готовая ОС.
+## Repository
 
-## С чего начать
+- [VoidX-System](https://github.com/Kokicek/VoidX-System) — operating system source repository.
 
-Если ты впервые открываешь рабочую документацию или продолжаешь разработку после перерыва, начни с этих файлов:
+## Documentation status
 
-- [Подробный рабочий журнал проекта](docs/PROJECT_WORKLOG.md) — история, архитектура, что реально реализовано, технические мелочи и ограничения.
-- [Графика и пользовательский интерфейс](docs/GRAPHICS_AND_INTERFACE.md) — framebuffer, терминал, Void Sans, идеи GUI и графической подсистемы.
-- [План разработки и передача контекста](docs/DEVELOPMENT_ROADMAP_AND_HANDOFF.md) — ближайшие этапы, известные ограничения и инструкции для следующего рабочего чата.
+Documents in this repository describe the intended design and specifications. Experimental implementation status is not tracked here.
 
-## Основные документы
-
-- [Общая спецификация](VOIDX_SPEC.md)
-- [Архитектура](docs/architecture/)
-- [Ядро](docs/kernel/)
-- [Orisis](docs/userspace/orisis.md)
-- [Архитектурные решения](docs/decisions/)
-
-## Репозитории
-
-- [VoidX-Documentation](https://github.com/Kokicek/VoidX-Documentation) — документация и архитектурные заметки.
-- [VoidX-System](https://github.com/Kokicek/VoidX-System) — исходный код системы.
-
-Репозитории развиваются отдельно и должны ссылаться друг на друга.
-
-## Статусы
-
-- `CONFIRMED` — решение принято.
-- `PROPOSED` — предложение, не согласовано.
-- `CANDIDATE` — рассматриваемый вариант.
-- `EXPERIMENTAL` — проверяется.
-- `UNRESOLVED` — открытый вопрос.
-- `REJECTED` — отклонено.
-
-Неуказанный статус не означает автоматического утверждения. Документация отделяет решения от гипотез.
-
-Лицензия пока не выбрана. Не добавлять лицензионных заявлений до отдельного решения.
